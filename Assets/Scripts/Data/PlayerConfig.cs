@@ -11,8 +11,8 @@ namespace Dungeon.Data
     public class PlayerConfig : ScriptableObject
     {
         [Header("Estadísticas")]
-        [Min(1)] public int maxHealth = 100;
-        [Min(1)] public int baseDamage = 10;
+        [Min(1)] public int maxHealth = 150;
+        [Min(1)] public int baseDamage = 18;
 
         [Header("Movimiento")]
         [Min(0.1f)] public float moveSpeed = 6f;

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4b140b09b89498484779b28552e2790, type: 3}
   m_Name: PlayerConfig
   m_EditorClassIdentifier: Dungeon.Data::Dungeon.Data.PlayerConfig
-  maxHealth: 100
-  baseDamage: 10
+  maxHealth: 150
+  baseDamage: 20
   moveSpeed: 6
   turnSpeed: 900
   attackCooldown: 0.4
